@@ -1,7 +1,5 @@
 # ChatGPT Archive
 
-Version: 1.1.0
-
 With the **ChatGPT Archive Plugin** for Typemill, you can import all your chats from ChatGPT into your Typemill website and build your own private knowledge base.
 
 ## Video Introduction
